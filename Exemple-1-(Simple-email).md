@@ -2,7 +2,7 @@
 
 fichier php 'index.php' :  
 
-++++++++++++++++START CODE++++++++++++++++
+START CODE
 
 <?php
 
@@ -20,13 +20,13 @@ $emailSend1->setMessageText("test");
 
 $emailSend1->send();
 
-++++++++++++++++END CODE++++++++++++++++
+END CODE
 
 ## Vous pouvez aussi entrer le nom de l'expéditeur et(ou) du destinataire.
 
 fichier php 'index.php' : 
 
-++++++++++++++++START CODE++++++++++++++++
+START CODE
 
 <?php
 
@@ -44,4 +44,4 @@ $emailSend1->setMessageText("test");
 
 $emailSend1->send();
 
-++++++++++++++++END CODE++++++++++++++++
+END CODE
