@@ -5,6 +5,8 @@ Pour envoyer facilement des e-mails et la possibilité d'utiliser des fichiers c
 
 Pas besoin de base de données, pas de configuration pour l'utiliser.
 
+Version PHP minimum : 8.
+
 Création de la doc des classes avec phpDocumentor.
 
 Test unitaire fait et validé avec phpunit, pour la validation des classes (pour supprimer un maximum de bug).
