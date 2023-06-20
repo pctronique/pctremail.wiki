@@ -1,6 +1,7 @@
 ## Pour envoyer un simple message.
 
-_fichier php 'index.php' :_ 
+_fichier php 'index.php' : _  
+
 `<?php
 require __DIR__ . "/../src/class/pctremail/EmailSend.php";
 
@@ -17,7 +18,8 @@ try {
 
 ## Vous pouvez aussi entrer le nom de l'expéditeur et(ou) du destinataire.
 
-_fichier php 'index.php' : _
+_fichier php 'index.php' : _ 
+
 `<?php
 require __DIR__ . "/../src/class/pctremail/EmailSend.php";
 
