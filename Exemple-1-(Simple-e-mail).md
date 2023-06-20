@@ -2,7 +2,7 @@
 
 _fichier php 'index.php' : _  
 
-`[<?php
+`<?php
 
 require __DIR__ . "/../src/class/pctremail/EmailSend.php";
 
@@ -16,7 +16,7 @@ $emailSend1->setObjet("test");
 
 $emailSend1->setMessageText("test");
 
-$emailSend1->send();]`
+$emailSend1->send();`
 
 ## Vous pouvez aussi entrer le nom de l'expéditeur et(ou) du destinataire.
 
