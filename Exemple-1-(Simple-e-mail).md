@@ -7,10 +7,15 @@ _fichier php 'index.php' : _
 require __DIR__ . "/../src/class/pctremail/EmailSend.php";
 
 $emailSend1 = new EmailSend();
+
 $emailSend1->setMailTo("to@test.fr");
+
 $emailSend1->setMailFrom("from@test.fr");
+
 $emailSend1->setObjet("test");
+
 $emailSend1->setMessageText("test");
+
 $emailSend1->send();
 `
 
@@ -23,9 +28,14 @@ _fichier php 'index.php' : _
 require __DIR__ . "/../src/class/pctremail/EmailSend.php";
 
 $emailSend1 = new EmailSend();
+
 $emailSend1->setMailTo("to@test.fr", "to");
+
 $emailSend1->setMailFrom("from@test.fr", "from");
+
 $emailSend1->setObjet("test");
+
 $emailSend1->setMessageText("test");
+
 $emailSend1->send();
 `
