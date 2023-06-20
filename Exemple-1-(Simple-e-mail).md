@@ -2,21 +2,25 @@
 
 _fichier php 'index.php' : _  
 
-`<?php`
+`
 
-`require __DIR__ . "/../src/class/pctremail/EmailSend.php";`
+<?php
 
-`$emailSend1 = new EmailSend();`
+require __DIR__ . "/../src/class/pctremail/EmailSend.php";
 
-`$emailSend1->setMailTo("to@test.fr");`
+$emailSend1 = new EmailSend();
 
-`$emailSend1->setMailFrom("from@test.fr");`
+$emailSend1->setMailTo("to@test.fr");
 
-`$emailSend1->setObjet("test");`
+$emailSend1->setMailFrom("from@test.fr");
 
-`$emailSend1->setMessageText("test");`
+$emailSend1->setObjet("test");
+
+$emailSend1->setMessageText("test");
 
 $emailSend1->send();
+
+`
 
 ## Vous pouvez aussi entrer le nom de l'expéditeur et(ou) du destinataire.
 
