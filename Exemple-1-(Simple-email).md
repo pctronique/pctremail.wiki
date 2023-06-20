@@ -1,8 +1,9 @@
 ## Pour envoyer un simple message.
 
-_fichier php 'index.php' : _  
+fichier php 'index.php' :  
 
-`<?php
+----------START CODE----------
+<?php
 
 require "./src/class/pctremail/EmailSend.php";
 
@@ -16,13 +17,17 @@ $emailSend1->setObjet("test");
 
 $emailSend1->setMessageText("test");
 
-$emailSend1->send();`
+$emailSend1->send();
+
+----------END CODE----------
 
 ## Vous pouvez aussi entrer le nom de l'expéditeur et(ou) du destinataire.
 
-_fichier php 'index.php' : _ 
+fichier php 'index.php' : 
 
-`<?php
+----------START CODE----------
+
+<?php
 
 require "./src/class/pctremail/EmailSend.php";
 
@@ -36,4 +41,6 @@ $emailSend1->setObjet("test");
 
 $emailSend1->setMessageText("test");
 
-$emailSend1->send();`
+$emailSend1->send();
+
+----------END CODE----------
