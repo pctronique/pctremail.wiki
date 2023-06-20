@@ -1,8 +1,8 @@
 ## C'est quoi messageemail ?
 
-Il va vous permettre de créer des messages qui vont contenir des variables. Vous pourrez utiliser un texte type et modifier le contenu de ces viables selon le besoin du message à envoyer par email.
+[https://github.com/pctronique/pctremail/tree/main/project/www/src/class/pctremail](https://github.com/pctronique/pctremail/tree/main/project/www/src/class/pctremail)
 
-https://github.com/pctronique/pctremail/tree/main/project/www/src/class/pctremail
+Il va vous permettre de créer des messages qui vont contenir des variables. Vous pourrez utiliser un texte type et modifier le contenu de ces viables selon le besoin du message à envoyer par email.
 
 ![carbon (9)](https://github.com/pctronique/pctremail/assets/101115090/6dbdba7e-418f-4584-bab0-9cab70fc10c7)
 
