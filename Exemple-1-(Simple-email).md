@@ -4,7 +4,7 @@ _fichier php 'index.php' : _
 
 `<?php
 
-require __DIR__ . "/../src/class/pctremail/EmailSend.php";
+require "./src/class/pctremail/EmailSend.php";
 
 $emailSend1 = new EmailSend();
 
@@ -24,7 +24,7 @@ _fichier php 'index.php' : _
 
 `<?php
 
-require __DIR__ . "/../src/class/pctremail/EmailSend.php";
+require "./src/class/pctremail/EmailSend.php";
 
 $emailSend1 = new EmailSend();
 
