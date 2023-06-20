@@ -3,11 +3,11 @@ Welcome to the pctremail wiki!
 
 Docs : [https://pctronique.github.io/pctremail/project/docs/](https://pctronique.github.io/pctremail/project/docs/)
 
-Class dans /project/www/src/class/pctremail/
+Class dans /project/www/src/class/pctremail/ ([https://github.com/pctronique/pctremail/tree/main/project/www/src/class/pctremail](https://github.com/pctronique/pctremail/tree/main/project/www/src/class/pctremail))
 
-Exemple : /project/www/example/
+Exemple : /project/www/example/ ([https://github.com/pctronique/pctremail/tree/main/project/www/example](https://github.com/pctronique/pctremail/tree/main/project/www/example))
 
-Le dossier du projet : /project/www/
+Le dossier du projet : /project/www/ (https://github.com/pctronique/pctremail/tree/main/project/www)
 
 En-dehors du dossier projet, c'est du contenu pour docker (pas utile si vous n'utilisez pas docker).
 
