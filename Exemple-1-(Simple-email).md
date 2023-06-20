@@ -4,8 +4,6 @@ fichier php 'index.php' :
 
 ++++++++++++++++START CODE++++++++++++++++
 
-`
-
 <?php
 
 require "./src/class/pctremail/EmailSend.php";
@@ -21,8 +19,6 @@ $emailSend1->setObjet("test");
 $emailSend1->setMessageText("test");
 
 $emailSend1->send();
-
-`
 
 ++++++++++++++++END CODE++++++++++++++++
 
