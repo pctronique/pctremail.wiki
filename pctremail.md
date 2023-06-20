@@ -1,1 +1,0 @@
-Va contenir les exemples pour pctremail.
