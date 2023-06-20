@@ -1,6 +1,6 @@
 ## Pour envoyer un simple message.
 
-fichier php 'index.php' :  
+fichier php 'index.php' : 
 
 START CODE
 
