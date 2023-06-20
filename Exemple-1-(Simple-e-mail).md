@@ -2,7 +2,8 @@
 
 _fichier php 'index.php' : _  
 
-`<?php
+`
+<?php
 
 require __DIR__ . "/../src/class/pctremail/EmailSend.php";
 
@@ -23,7 +24,8 @@ $emailSend1->send();
 
 _fichier php 'index.php' : _ 
 
-`<?php
+`
+<?php
 
 require __DIR__ . "/../src/class/pctremail/EmailSend.php";
 
