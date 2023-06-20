@@ -1,4 +1,4 @@
-L'utilisation du try catch.
+## L'utilisation du try catch.
 
 Pour éviter d'afficher le message d'erreur sur votre page, vous pouvez utiliser le try catch.
 
