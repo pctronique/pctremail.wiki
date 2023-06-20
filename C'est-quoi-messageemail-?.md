@@ -9,3 +9,5 @@ Ici, il serait bien de mettre le nom et la date dans une variable, comme dans l'
 ![carbon (10)](https://github.com/pctronique/pctremail/assets/101115090/b2d55061-fc5e-49fc-b5e9-b2b159a7acf6)
 
 Voilà l'utilité de cette classe.
+
+Par défaut, l'indication d'une variable se fait avec {{NAME_VAR}}, qui doit contenir le nom de la variable.
