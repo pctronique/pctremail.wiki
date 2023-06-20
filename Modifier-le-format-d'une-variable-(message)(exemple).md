@@ -2,7 +2,7 @@
 
 Vous pouvez modifier le format de la variable par défaut {{NAME_VAR}} par un autre format, par exemple [#NAME_VAR#].
 
-Vous devez entrer le nouveau nom de la méthode avec le %s (le code remplacera le %s par le nom de la variable).
+Vous devez entrer le nouveau nom du format avec le %s (le code remplacera le %s par le nom de la variable).
 
 Si vous oubliez le %s, il y aura une erreur et celui-ci ne sera pas utilisable, pour notre exemple, on va entrer [#%s#].
 
