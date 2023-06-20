@@ -2,13 +2,13 @@
 
 Vous pouvez envoyer un message avec un texte pris dans un fichier.
 
-Fichier test.txt : 
+### Fichier test.txt : 
 
 [https://github.com/pctronique/pctremail/blob/main/project/www/example/pctremail/test.txt](https://github.com/pctronique/pctremail/blob/main/project/www/example/pctremail/test.txt)
 
 ![carbon (4)](https://github.com/pctronique/pctremail/assets/101115090/749126e1-c0b2-4733-9898-f88bcfb9bcd2)
 
-Le code : 
+### Le code : 
 
 [https://github.com/pctronique/pctremail/blob/main/project/www/example/pctremail/exemple4.php](https://github.com/pctronique/pctremail/blob/main/project/www/example/pctremail/exemple4.php)
 
