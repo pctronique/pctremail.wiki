@@ -6,13 +6,13 @@
 
 ## Ou en utilisant un fichier html.
 
-Fichier test.html
+### Fichier test.html
 
 [https://github.com/pctronique/pctremail/blob/main/project/www/example/pctremail/test.html](https://github.com/pctronique/pctremail/blob/main/project/www/example/pctremail/test.html)
 
 ![carbon (7)](https://github.com/pctronique/pctremail/assets/101115090/7c8faa59-6257-46ee-8cb6-78969277e392)
 
-Le code : 
+### Le code : 
 
 [https://github.com/pctronique/pctremail/blob/main/project/www/example/pctremail/exemple6.php](https://github.com/pctronique/pctremail/blob/main/project/www/example/pctremail/exemple6.php)
 
