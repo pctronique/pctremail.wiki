@@ -2,7 +2,7 @@
 
 fichier php 'index.php' :  
 
-#*#*#START CODE#*#*#
+###START CODE###
 
 `
 
