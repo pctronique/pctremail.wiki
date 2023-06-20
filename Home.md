@@ -1,7 +1,7 @@
 Welcome to the pctremail wiki!
 
 
-Pour envoyer facilement des e-mails et de la possibilité pour avoir des fichiers contenant tous vos messages à envoyer.
+Pour envoyer facilement des e-mails et la possibilité utiliser des fichiers contenant tous vos messages à envoyer.
 
 Pas besoin de base de données, pas de configuration pour l'utiliser.
 
