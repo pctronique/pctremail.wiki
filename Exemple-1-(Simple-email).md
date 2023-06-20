@@ -2,46 +2,11 @@
 
 fichier php 'index.php' : 
 
-START CODE
-
-<?php
-
-require "./src/class/pctremail/EmailSend.php";
-
-$emailSend1 = new EmailSend();
-
-$emailSend1->setMailTo("to@test.fr");
-
-$emailSend1->setMailFrom("from@test.fr");
-
-$emailSend1->setObjet("test");
-
-$emailSend1->setMessageText("test");
-
-$emailSend1->send();
-
-END CODE
+![carbon](https://github.com/pctronique/pctremail/assets/101115090/f076a217-94d3-4059-b538-aa3d0accc473)
 
 ## Vous pouvez aussi entrer le nom de l'expéditeur et(ou) du destinataire.
 
 fichier php 'index.php' : 
 
-START CODE
+![carbon (1)](https://github.com/pctronique/pctremail/assets/101115090/99edbb4f-7d53-4ec4-8866-42c2f0575095)
 
-<?php
-
-require "./src/class/pctremail/EmailSend.php";
-
-$emailSend1 = new EmailSend();
-
-$emailSend1->setMailTo("to@test.fr", "to");
-
-$emailSend1->setMailFrom("from@test.fr", "from");
-
-$emailSend1->setObjet("test");
-
-$emailSend1->setMessageText("test");
-
-$emailSend1->send();
-
-END CODE
