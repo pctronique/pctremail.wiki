@@ -23,4 +23,9 @@ En-dehors du dossier projet, c'est du contenu pour docker (pas utile si vous n'u
 
 Créer avec docker, mais vous pouvez l'utiliser avec WAMP, LAMP, etc...
 
+Validation des tests unitaires : 
+
+![Screenshot_20230621_070827](https://github.com/pctronique/pctremail/assets/101115090/428ae096-124e-40de-9293-8594eebcc0eb)
+
+![Screenshot_20230621_070850](https://github.com/pctronique/pctremail/assets/101115090/98740284-994e-4935-8b33-9ba90d2ffc51)
 
