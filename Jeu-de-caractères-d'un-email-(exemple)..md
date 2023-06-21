@@ -1,4 +1,6 @@
-## Il est possible de modifier le jeu de caratères d'un email, par défaut, il est en UTF-8.
+## Il est possible de modifier le jeu de caratères d'un email.
+
+Par défaut, le jeu de caratères est en UTF-8, mais vous pouvez le modifier.
 
 Si le jeu de caratères n'est pas valide, il y aura une erreur lors de l'utilisation de la méthode.
 
